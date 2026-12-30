@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { FaArrowLeft, FaEye, FaThumbsUp, FaThumbsDown } from "react-icons/fa6";
+type Props = {
+  params: Promise<{ id: string }>;
+};
 
-async function articleDetail({ params }) {
+async function articleDetail({ params }: Props) {
   const { id } = await params;
 
   const detailResponse = await fetch(`https://dummyjson.com/posts/${id}`);
@@ -19,7 +22,7 @@ async function articleDetail({ params }) {
 
         <article className="bg-white rounded-2xl shadow-xl p-8 sm:p-10 border border-gray-100">
           <div className="flex flex-wrap gap-2 mb-4">
-            {detail?.tags?.map((tag, index) => {
+            {detail?.tags?.map((tag: string, index: number) => {
               return (
                 <span
                   key={index}

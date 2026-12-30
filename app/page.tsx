@@ -49,7 +49,9 @@ export default async function Home() {
                 <div className="flex items-center gap-2 text-blue-700">
                   <FaLocationDot className="text-xl" />
                   <div>
-                    <h2 className="text-xl font-bold text-gray-800">Mumbai Live</h2>
+                    <h2 className="text-xl font-bold text-gray-800">
+                      Mumbai Live
+                    </h2>
                     <span className="text-xs text-gray-500 font-medium">
                       Maharashtra, India
                     </span>
@@ -143,7 +145,8 @@ export default async function Home() {
               Everything You Need to Tour the City
             </h2>
             <p className="text-xs sm:text-sm text-gray-500 mt-1">
-              Browse top destinations, read curated articles, and get live weather forecasts.
+              Browse top destinations, read curated articles, and get live
+              weather forecasts.
             </p>
           </div>
 
@@ -157,7 +160,8 @@ export default async function Home() {
               Looking for a Specific Place in Mumbai?
             </h3>
             <p className="text-blue-100 text-sm mt-2">
-              Search any neighborhood, beach, monument, or cafe to view exact coordinates and live weather forecast.
+              Search any neighborhood, beach, monument, or cafe to view exact
+              coordinates and live weather forecast.
             </p>
           </div>
 

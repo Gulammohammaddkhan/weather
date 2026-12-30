@@ -159,7 +159,8 @@ async function Page({ params, searchParams }: Props) {
           </div>
           <h2 className="text-2xl font-bold text-gray-800">Place Not Found</h2>
           <p className="text-gray-500 text-sm mt-2">
-            We couldn&apos;t find details for &ldquo;{decodedId}&rdquo;. Please check the spelling or search again.
+            We couldn&apos;t find details for &ldquo;{decodedId}&rdquo;. Please
+            check the spelling or search again.
           </p>
           <Link
             href="/search"
@@ -304,7 +305,10 @@ async function Page({ params, searchParams }: Props) {
                     <FaCompass />
                   </div>
                 </div>
-                <div className="text-lg font-bold text-gray-800 truncate" title={`${lat}°`}>
+                <div
+                  className="text-lg font-bold text-gray-800 truncate"
+                  title={`${lat}°`}
+                >
                   {lat}°
                 </div>
               </div>
@@ -319,7 +323,10 @@ async function Page({ params, searchParams }: Props) {
                     <FaGlobe />
                   </div>
                 </div>
-                <div className="text-lg font-bold text-gray-800 truncate" title={`${lon}°`}>
+                <div
+                  className="text-lg font-bold text-gray-800 truncate"
+                  title={`${lon}°`}
+                >
                   {lon}°
                 </div>
               </div>
@@ -328,7 +335,8 @@ async function Page({ params, searchParams }: Props) {
             {/* External Google Maps Button */}
             <div className="mt-8 pt-6 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="text-xs text-gray-500 text-center sm:text-left">
-                Location data provided by OpenStreetMap &amp; Weather by Open-Meteo.
+                Location data provided by OpenStreetMap &amp; Weather by
+                Open-Meteo.
               </div>
               <a
                 href={`https://www.google.com/maps/search/?api=1&query=${lat},${lon}`}
